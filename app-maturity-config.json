@@ -1,0 +1,190 @@
+{
+  "account_deletion": {
+    "enabled": true,
+    "grace_days": 7,
+    "show_cancel_on_login": true
+  },
+  "block_report_mute": {
+    "enabled": true,
+    "surfaces": [
+      "profile",
+      "feed",
+      "public_scan"
+    ]
+  },
+  "deep_links": {
+    "enabled": true,
+    "routes": [
+      "scan",
+      "trip",
+      "place",
+      "profile",
+      "travel-dna",
+      "settings/social",
+      "notifications"
+    ]
+  },
+  "degraded_mode": {
+    "api_failure_threshold": 3,
+    "body": {
+      "en": "You can keep using Wayonara. We’ll retry automatically in the background."
+    },
+    "cooldown_seconds": 240,
+    "enabled": true,
+    "title": {
+      "en": "Some services are slower than usual"
+    },
+    "window_seconds": 120
+  },
+  "device_sessions": {
+    "allow_logout_all": true,
+    "enabled": true,
+    "show_last_activity": true
+  },
+  "enabled": true,
+  "force_update": {
+    "body": {
+      "en": "This version is no longer supported. Update Wayonara to continue."
+    },
+    "enabled": false,
+    "minimum_supported_ios_version": "0.0.0",
+    "recommended_ios_version": null,
+    "soft_body": {
+      "en": "Update when you can for the latest fixes and improvements."
+    },
+    "soft_title": {
+      "en": "A smoother Wayonara is available"
+    },
+    "store_url": "https://apps.apple.com/app/id6791573183",
+    "title": {
+      "en": "Update Wayonara"
+    }
+  },
+  "job_queue": {
+    "enabled": true,
+    "show_home_summary": true,
+    "tracked_types": [
+      "scan",
+      "batch_scan",
+      "trip_import",
+      "social_scan"
+    ]
+  },
+  "maintenance_mode": {
+    "blocked_actions": [],
+    "body": {
+      "en": "You can still browse saved content while we finish maintenance."
+    },
+    "enabled": false,
+    "title": {
+      "en": "Some actions are briefly paused"
+    }
+  },
+  "minimum_supported_ios_version": "0.0.0",
+  "moderation_dashboard": {
+    "enabled": true,
+    "sla_hours": 24
+  },
+  "notifications_center": {
+    "critical_types": [
+      "analysis_ready",
+      "trip_import_ready",
+      "account_notice"
+    ],
+    "enabled": true,
+    "persistent_inbox": true
+  },
+  "offline_state": {
+    "cache_surfaces": [
+      "home",
+      "history",
+      "travel_dna",
+      "trips",
+      "saved"
+    ],
+    "enabled": true
+  },
+  "privacy_center": {
+    "enabled": true,
+    "show_connected_accounts": true,
+    "show_data_export": true,
+    "show_social_consent": true
+  },
+  "rating_prompt": {
+    "enabled": true,
+    "events": [
+      "scan_completed",
+      "trip_lens_created",
+      "shared_scan"
+    ],
+    "min_positive_events": 3
+  },
+  "recommended_ios_version": null,
+  "referral_loop": {
+    "enabled": true,
+    "reward_copy": {
+      "en": "Invite friends and unlock early travel perks."
+    },
+    "show_progress": true
+  },
+  "retry_error_ux": {
+    "enabled": true,
+    "show_report_problem": true,
+    "show_retry": true
+  },
+  "runtime_capability_controls": {
+    "enabled": true,
+    "ttl_seconds": 120,
+    "home_social_entry": {
+      "enabled": true,
+      "share": {
+        "enabled": true,
+        "require_worker_heartbeat": false
+      },
+      "scout": {
+        "enabled": true,
+        "require_worker_heartbeat": true,
+        "platforms": {
+          "instagram": { "enabled": true },
+          "facebook": { "enabled": true },
+          "x": { "enabled": true },
+          "whatsapp": { "enabled": true }
+        }
+      }
+    },
+    "trip_scan": {
+      "enabled": true,
+      "require_worker_heartbeat": true
+    }
+  },
+  "saved_hub": {
+    "collections": [
+      "places",
+      "trips",
+      "scans",
+      "routes",
+      "ideas"
+    ],
+    "enabled": true
+  },
+  "schema_version": 1,
+  "toast_system": {
+    "enabled": true,
+    "max_visible": 1,
+    "placement": "bottom"
+  },
+  "undo_actions": {
+    "actions": [
+      "delete_scan",
+      "remove_saved",
+      "remove_trip_photo"
+    ],
+    "enabled": true,
+    "seconds": 6
+  },
+  "updated_at": null,
+  "whats_new": {
+    "enabled": true,
+    "items": []
+  }
+}
